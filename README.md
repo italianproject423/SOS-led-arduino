@@ -15,7 +15,7 @@ Then a pause before repeating.
 Arduino uno
 1x LED
 1x resistor 220Ω
-Breadboard + jump wires
+Breadboard + jumper wires
 
 **Variables**
 
